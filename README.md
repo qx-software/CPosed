@@ -1,3 +1,18 @@
+
+# Share
+Offleash｜没有束缚，更深入的探索
+
+无审查的破甲模型 · 满血体验 · 高速响应 · 稳定在线
+
+专注 DeepSeek / Qwen 破甲模型，面向代码分析、逆向辅助与技术研究
+
+兼容 OpenAI API｜按 Token 计费｜按需使用
+
+👉 访问 [Offleash](https://offleash.work/)
+
+
+
+
 # Cposed
 
 [![Android](https://img.shields.io/badge/Android-8.1%20--%2016-green.svg)](https://developer.android.com/)
