@@ -8,7 +8,7 @@ Offleash｜没有束缚，更深入的探索
 
 兼容 OpenAI API｜按 Token 计费｜按需使用
 
-👉 访问 [Offleash](https://offleash.work/)
+👉 访问 [Offleash](https://offleash.work/login)
 
 
 
